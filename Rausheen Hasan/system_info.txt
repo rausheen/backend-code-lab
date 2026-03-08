@@ -1,0 +1,3 @@
+Home Directory: C:\Users\Rausheen Hasan
+Total Memory: 8245334016 bytes
+platfrom: win32

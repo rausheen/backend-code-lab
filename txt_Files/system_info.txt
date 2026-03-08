@@ -1,0 +1,3 @@
+Home_Directory: c:\Users\Rausheen
+Total Memory: 6376402944 bytes
+Platform: win32
